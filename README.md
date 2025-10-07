@@ -13,14 +13,28 @@ formats, network stream packet formats, etc.
 
 Further reading:
 
-* [About Kaitai Struct](http://kaitai.io/)
-* [About API implemented in this library](http://doc.kaitai.io/stream_api.html)
-* [JavaScript-specific notes](http://doc.kaitai.io/lang_javascript.html) - also includes Quick start guide
+* [About Kaitai Struct](https://kaitai.io/)
+* [About API implemented in this library](https://doc.kaitai.io/stream_api.html)
+* [JavaScript-specific notes](https://doc.kaitai.io/lang_javascript.html) - also includes Quick start guide
+
+## Development
+
+After cloning this repository, you must run these commands to compile the
+TypeScript source file [`KaitaiStream.ts`](./KaitaiStream.ts) into the
+`KaitaiStream.js` file (ignored by Git) with JavaScript code:
+
+```shell
+npm install
+npm run build
+```
+
+`npm run build` also needs to be run after each change to
+[`KaitaiStream.ts`](./KaitaiStream.ts).
 
 ## Licensing
 
 Copyright 2012-2016 Ilmari Heikkinen\
-Copyright 2016-2022 Kaitai Project
+Copyright 2016-2025 Kaitai Project
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
